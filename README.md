@@ -1,77 +1,91 @@
-<!-- PROFILE README START -->
+# 👋 Hi, I'm Feyruza Dawud Sualih
 
-# 👋 Hi, I’m Feyruza Dawud
+**Junior Backend Developer | Systems Thinker | Problem Solver**
 
-Final-year Computer Science student passionate about **building full-stack web applications**.  
-I enjoy creating clean, user-friendly interfaces with **React + TypeScript**, and designing backend logic with **Node.js & MySQL**.
+I build production-ready backend systems with clean architecture, proper authentication, and real-world integrations. Currently completing an advanced backend mentorship (Fastify, Docker, API design).
+
+📍 Addis Ababa, Ethiopia | 💼 Open for Junior Backend / Full-stack roles
+
+---
+
+## 🔧 Technical Stack
+
+| Category | Technologies |
+|----------|-------------|
+| **Languages** | C++, JavaScript, TypeScript, SQL |
+| **Backend** | Node.js, Express, Fastify (mentorship), Jest, Vitest, Swagger |
+| **Databases** | PostgreSQL, MySQL, Prisma ORM |
+| **Frontend** | React, Next.js, Tailwind CSS  |
+| **DevOps & Tools** | Docker, Git, GitHub Actions, Render, Vercel, Neon, Postman |
+
+---
+
+## 🚀 Featured Project
+
+### Sew-Le-Sew – AI-Powered Healthcare Donation Platform
+*Backend Lead & Full-stack Developer | Live in Production*
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-vercel-green)](https://sew-le-sew-platform.vercel.app)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repo-blue)](https://github.com/precious161/Sew-Le-Sew-A-unified-Donation-Platform)
+
+A unified donation coordination platform connecting donors, recipients, and the Ethiopian Red Cross Society.
+
+**What I built:**
+- RESTful APIs with Node.js + Express + Prisma (PostgreSQL)
+- JWT + Google OAuth 2.0 authentication
+- Groq AI chatbot, Cloudinary file storage, Leaflet Maps, Gmail SMTP
+- Full deployment: Render (backend), Vercel (frontend), Neon (DB)
+- Docker Compose for local development
+- CI/CD with GitHub Actions
+
+**Architecture:** Three-tier client-server with external API integrations
+
+---
+
+## 📊 GitHub Stats & Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=precious161&show_icons=true&theme=dark)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=precious161&layout=compact&theme=dark)
+
+**500+ contributions in last year**
+
+---
+
+## 🧠 Problem Solving
+
+- **HackerRank:** 40+ problems solved
+- **LeetCode:** 20+ problems solved
+- Practicing DSA: Linked Lists, Graphs, Recursion, Dynamic Programming
+
+---
+
+## 📌 Other Projects
+
+| Project | Description | Stack |
+|---------|-------------|-------|
+| [Sisterhood Connect](https://github.com/Yasmin-AS/Sisterhood-connect) | Hackathon project – donation platform backend | Node.js, Express, MySQL |
+| [Foodish Platform](https://github.com/precious161/foodish-recipe-platform) | Recipe discovery frontend (private – team project) | React, TypeScript, Tailwind |
+| [ALX ShopFront](https://github.com/precious161/alx-shopfront) | E-commerce catalog with Redux | React, Redux, TypeScript |
 
 ---
 
 ## 🌱 Currently Learning
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+- Fastify (advanced backend patterns)
+- Docker & container orchestration
+- Writing unit/integration tests (Jest, Vitest)
+- System design for scale
 
 ---
 
-## 🔭 What I’m Working On
-- Polishing my **full-stack GitHub projects**  
-- Building focused frontend + backend demos  
-- Practicing **DSA on HackerRank & LeetCode**  
-- Preparing for **software engineering internships**
+## 📫 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1.2k_followers-blue)](https://linkedin.com/in/feyruzadawud)
+[![GitHub](https://img.shields.io/badge/GitHub-precious161-black)](https://github.com/precious161)
+[![HackerRank](https://img.shields.io/badge/HackerRank-40+-green)](https://www.hackerrank.com/profile/feyruza_dawud_ug)
+[![LeetCode](https://img.shields.io/badge/LeetCode-20+-orange)](https://leetcode.com/precious1619/)
+[![Email](https://img.shields.io/badge/Email-feyruuz1619-red)](mailto:feyruuz1619@gmail.com)
 
 ---
 
-## 💼 What I’m Looking For
-Internship opportunities where I can:  
-- Write production-level frontend & backend code  
-- Collaborate in real teams  
-- Build meaningful, end-to-end applications  
-
----
-
-## 🛠 Tech Stack
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-
-
----
-
-## 📂 My Projects
-
-| Project | Description | Tech Stack |
-|--------|-------------|------------|
-| **Listing App** | A responsive frontend app with dynamic listings | React, TypeScript, Tailwind CSS |
-| **Todo App** | Beginner-friendly React + TypeScript app | React, TypeScript |
-| **ALX TypeScript Project** | Interfaces, classes, Webpack setup | TypeScript, Webpack |
-| **Hackathon Project** | Full-stack Node.js + MySQL project | Node.js, Express, MySQL |
-| **Foodish Platform (Private)** | Team Internship project, frontend  | React, TS |
-
-> ⚠️ Private team projects are not public, but I contributed significantly to backend and frontend features.
-
----
-
-## 🏆 Problem-Solving Profiles
-[![LeetCode](https://img.shields.io/badge/LeetCode-F79F1F?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/precious1619/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/feyruza_dawud_ug)
-
----
-
-## 📫 Contact Me
-- **Email:** feyruuz1619@gmail.com 
-- **LinkedIn:** (https://www.linkedin.com/in/feyruzadawud/)  
-
-
----
-
-<!-- PROFILE README END -->
+*"From Heart to Hand" – Building systems that matter.*
